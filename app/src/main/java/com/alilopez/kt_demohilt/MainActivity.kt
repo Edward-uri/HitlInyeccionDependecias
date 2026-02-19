@@ -13,6 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.alilopez.demo.features.jsonplaceholder.presentation.screens.PostsScreen
 import com.alilopez.kt_demohilt.core.ui.theme.AppTheme
+import com.alilopez.kt_demohilt.features.RickAndMorty.presentation.screens.CharacterScreen
 import com.alilopez.kt_demohilt.features.feature01.presentation.HomeScreen
 import dagger.hilt.android.AndroidEntryPoint
 
@@ -23,7 +24,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             AppTheme {
-                PostsScreen()
+                //PostsScreen()
+                CharacterScreen()
             }
         }
     }

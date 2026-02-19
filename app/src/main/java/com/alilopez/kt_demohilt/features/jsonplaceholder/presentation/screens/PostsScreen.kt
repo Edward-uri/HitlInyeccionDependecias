@@ -97,4 +97,3 @@ fun PostsScreen(viewModel : PostsViewModel = hiltViewModel()) {
 
     }
 }
-
